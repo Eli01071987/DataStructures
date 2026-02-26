@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LFQueue", "LFQueue.csproj", "{C016B39C-391C-40DD-B362-4BAAF5FCAF54}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LFQueueUnitTests", "..\LFQueueUnitTests\LFQueueUnitTests.csproj", "{5FB69347-6949-466C-86C2-7072EB078531}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C016B39C-391C-40DD-B362-4BAAF5FCAF54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C016B39C-391C-40DD-B362-4BAAF5FCAF54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C016B39C-391C-40DD-B362-4BAAF5FCAF54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C016B39C-391C-40DD-B362-4BAAF5FCAF54}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5FB69347-6949-466C-86C2-7072EB078531}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FB69347-6949-466C-86C2-7072EB078531}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FB69347-6949-466C-86C2-7072EB078531}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FB69347-6949-466C-86C2-7072EB078531}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BA1ECCE3-75C5-4BC4-89B3-B37E0EB6113F}
+	EndGlobalSection
+EndGlobal
